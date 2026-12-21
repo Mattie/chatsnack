@@ -355,9 +355,11 @@ class YAML(formatters.FileFormatter):
                 return dumper.represent_scalar("tag:yaml.org,2002:str", data, style='|')
             return dumper.represent_scalar("tag:yaml.org,2002:str", data, style='')
 
-        # Configure the library to use plain style for dictionary keys
-        yaml.representer.add_representer(str, represent_plain_str)
-
+        # add_representer changes the shared class. Keep chat styles local to this dump.
+        # Instantiate before setting default_style so non-string scalars stay plain.
+        representer = yaml.representer
+        representer.yaml_representers = representer.yaml_representers.copy()
+        representer.yaml_representers[str] = represent_plain_str
 
         yaml.default_style = "|"  # support the cleaner multiline format for source code blocks
 
