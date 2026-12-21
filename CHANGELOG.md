@@ -6,6 +6,11 @@ first `master` commit carrying that package version. Intervening changes are
 grouped into the next recorded version; dates describe git history rather than
 verified package publication dates.
 
+## Unreleased
+
+- Saving a chat no longer changes how other YAML writers format strings.
+  Sampler assets saved after a chat may return to their usual formatting on the next save.
+
 ## 0.10.0 -- 2026-10-13
 
 - Samplers now default to OpenAI Decisions with `gpt-6-luna`. Set
