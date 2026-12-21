@@ -906,14 +906,14 @@ oldlibyaml = ["ruamel.yaml.clib ; platform_python_implementation == \"CPython\""
 
 [[package]]
 name = "snapclass"
-version = "0.2.0"
+version = "0.2.3"
 description = "Human-readable file persistence for Python dataclasses."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "snapclass-0.2.0-py3-none-any.whl", hash = "sha256:681fd876e438df923c5813e77b33ed5d3be2dfbd8486256bca1d44d081dd1d8d"},
-    {file = "snapclass-0.2.0.tar.gz", hash = "sha256:d9de4271e385e0b6a5b44aa80255bf5da0ff36d5a593bf8b18c2049f8bd1ab93"},
+    {file = "snapclass-0.2.3-py3-none-any.whl", hash = "sha256:62ca484dd6875ea23449861b32ad8c622d9a23a7b7c1605dfd59947ba9c98346"},
+    {file = "snapclass-0.2.3.tar.gz", hash = "sha256:3e2fa2b6e065286aa10c86795f10610de1561ee3c191c1b1b34646f1739f6d9c"},
 ]
 
 [package.dependencies]
@@ -1162,4 +1162,4 @@ rich = ["rich"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "64f80332ae8c86b2a10fc9aef2209fdf75d041a92b5f8b0d9b7f6e2edc780601"
+content-hash = "82eb9066b764e373e4f6e4dd98b3aa1471976dc54b706091ea092c3c358f4ac3"

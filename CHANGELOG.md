@@ -6,10 +6,11 @@ first `master` commit carrying that package version. Intervening changes are
 grouped into the next recorded version; dates describe git history rather than
 verified package publication dates.
 
-## Unreleased
+## 0.10.1 -- 2026-12-21
 
 - Saving a chat no longer changes how other YAML writers format strings.
   Sampler assets saved after a chat may return to their usual formatting on the next save.
+- Raise the minimum Snapclass version to `0.2.3`.
 
 ## 0.10.0 -- 2026-10-13
 
